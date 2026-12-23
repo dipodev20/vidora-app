@@ -39,9 +39,12 @@ Playback availability depends on the network, region, device and changes on the 
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshot-library.jpg" width="48%" alt="Vidora library and track list" />
-  <img src="assets/screenshot-details.jpg" width="48%" alt="Vidora fullscreen audio player" />
+  <a href="https://dipodev20.github.io/vidora-app/">
+    <img src="assets/screenshots-carousel.gif" width="360" alt="Vidora screenshots carousel" />
+  </a>
 </p>
+
+<p align="center"><sub>Auto-rotating carousel of all five screens · <a href="https://dipodev20.github.io/vidora-app/">open interactive version</a></sub></p>
 
 ## APK installation
 
