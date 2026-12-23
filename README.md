@@ -42,8 +42,11 @@
 ### Скриншоты
 
 <p align="center">
-  <img src="assets/screenshot-library.jpg" width="46%" alt="Библиотека и список треков Vidora" />
-  <img src="assets/screenshot-details.jpg" width="46%" alt="Действия и описание видео Vidora" />
+  <img src="assets/screenshot-library.jpg" width="100%" alt="Библиотека и список треков Vidora" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-details.jpg" width="100%" alt="Действия и описание видео Vidora" />
 </p>
 
 ### Установка APK
@@ -73,8 +76,11 @@ Playback availability depends on the network, region, device and changes on the 
 ### Screenshots
 
 <p align="center">
-  <img src="assets/screenshot-library.jpg" width="46%" alt="Vidora library and track list" />
-  <img src="assets/screenshot-details.jpg" width="46%" alt="Vidora video actions and description" />
+  <img src="assets/screenshot-library.jpg" width="100%" alt="Vidora library and track list" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-details.jpg" width="100%" alt="Vidora video actions and description" />
 </p>
 
 ### APK installation
