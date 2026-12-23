@@ -44,7 +44,7 @@ Playback availability depends on the network, region, device and changes on the 
   </a>
 </p>
 
-<p align="center"><sub>Auto-rotating carousel of all five screens · <a href="https://dipodev20.github.io/vidora-app/">open interactive version</a></sub></p>
+<p align="center"><sub>Sliding carousel of all five screens · <a href="https://dipodev20.github.io/vidora-app/">open interactive version</a></sub></p>
 
 ## APK installation
 
