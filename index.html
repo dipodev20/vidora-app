@@ -111,6 +111,21 @@ footer{border-top:1px solid #ffffff12;padding:27px 0 calc(35px + env(safe-area-i
 .ph{position:absolute;left:50%;top:10px;width:250px;margin-left:-125px;padding:8px;border-radius:38px;background:linear-gradient(135deg,#666,#111 25%,#050505 75%,#555);box-shadow:0 34px 60px #000b,0 0 0 1px #fff3;transition:transform .7s cubic-bezier(.2,.75,.25,1),opacity .7s;will-change:transform,opacity,filter;backface-visibility:hidden}
 .ph img{display:block;width:100%;aspect-ratio:1080/2142;object-fit:cover;border-radius:30px;pointer-events:none}
 .car.drag .ph{transition:none}.dots{display:flex;justify-content:center;gap:4px}.dots button{width:28px;height:28px;border:0;padding:0;background:none}.dots button:before{content:"";display:block;width:8px;height:8px;margin:auto;border-radius:9px;background:#555;transition:.3s}.dots button[aria-current=true]:before{width:22px;background:#fff}
+
+footer a{color:#9a9a9a;text-decoration:none;transition:color .2s}
+footer a:hover{color:#fff}
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:100;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none}
+.cookie-banner[hidden]{display:none}
+.cookie-box{pointer-events:auto;width:min(1120px,100%);display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;padding:15px 17px;border:1px solid #ffffff1f;border-radius:20px;background:linear-gradient(145deg,rgba(25,26,33,.95),rgba(10,11,14,.97));box-shadow:0 18px 55px #000b,inset 0 1px #ffffff14;color:#cfd3db;font-size:12px;line-height:1.55}
+.cookie-box p{margin:0;flex:1 1 280px}
+.cookie-box a{color:#fff;font-weight:700;text-decoration:none}
+.cookie-box a:hover{text-decoration:underline}
+.cookie-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto;flex-wrap:wrap}
+.cookie-btn{appearance:none;border:1px solid #ffffff22;background:#ffffff0c;color:#f1f2f5;border-radius:12px;padding:9px 14px;font:700 12px "Manrope",sans-serif;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s}
+.cookie-btn:hover{background:#ffffff16;border-color:#ffffff36}
+.cookie-btn.primary{background:#f1f2f5;color:#0a0b0e;border-color:#f1f2f5}
+.cookie-btn.primary:hover{background:#fff}
+@media(max-width:650px){.cookie-actions{width:100%}.cookie-btn{flex:1;text-align:center}}
 </style>
 </head>
 <body>
@@ -156,7 +171,7 @@ footer{border-top:1px solid #ffffff12;padding:27px 0 calc(35px + env(safe-area-i
  </div>
 </section>
 </main>
-<footer><div class="wrap footer-inner"><div class="footer-brand">Vidora</div><div data-en="Unofficial app. Not affiliated with YouTube or Google. Videos in the screenshot belong to their authors." data-ru="Неофициальное приложение. Не связано с YouTube и Google. Видео на снимке принадлежат их авторам.">Unofficial app. Not affiliated with YouTube or Google. Videos in the screenshot belong to their authors.</div><div>© 2026 Vidora</div></div></footer>
+<footer><div class="wrap footer-inner"><div class="footer-brand">Vidora</div><div data-en="Unofficial app. Not affiliated with YouTube or Google. Videos in the screenshot belong to their authors." data-ru="Неофициальное приложение. Не связано с YouTube и Google. Видео на снимке принадлежат их авторам.">Unofficial app. Not affiliated with YouTube or Google. Videos in the screenshot belong to their authors.</div><div>© 2026 Vidora · <a href="privacy.html">Privacy Policy</a></div></div></footer>
 <script>
 const tabs=[...document.querySelectorAll('.tabs button')],screens=[...document.querySelectorAll('.scr')];
 tabs.forEach((b,i)=>b.addEventListener('click',()=>tabs.forEach((x,j)=>{x.setAttribute('aria-pressed',String(i===j));screens[j].classList.toggle('on',i===j)})));
@@ -180,6 +195,18 @@ car.onpointerdown=e=>{x0=e.clientX;clearInterval(timer);car.classList.add('drag'
 car.onpointermove=e=>{if(x0===null)return;dx=Math.max(-1,Math.min(1,(e.clientX-x0)/180));scheduleDraw()};
 car.onpointerup=car.onpointercancel=()=>{if(x0===null)return;x0=null;car.classList.remove('drag');go(dx<-.2?cur+1:dx>.2?cur-1:cur);play()};
 if('IntersectionObserver' in window){new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)play();else clearInterval(timer)},{threshold:.05}).observe(car)}document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else if(visible)play()});draw();play()})();
+</script>
+<div class="cookie-banner" id="cookie-banner" hidden>
+  <div class="cookie-box" role="dialog" aria-label="Cookie notice">
+    <p>This site uses cookies for basic functionality and analytics. By continuing, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <a class="cookie-btn" href="privacy.html">Privacy Policy</a>
+      <button class="cookie-btn primary" id="cookie-accept" type="button">Accept</button>
+    </div>
+  </div>
+</div>
+<script>
+(()=>{const banner=document.getElementById('cookie-banner');if(!banner)return;let accepted=false;try{accepted=localStorage.getItem('cookies_accepted')==='true'}catch(e){}if(!accepted)banner.hidden=false;const btn=document.getElementById('cookie-accept');if(btn)btn.addEventListener('click',()=>{try{localStorage.setItem('cookies_accepted','true')}catch(e){}banner.hidden=true})})();
 </script>
 </body>
 </html>
