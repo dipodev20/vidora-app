@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dipodev20/vidora-app/releases/download/v0.5.2/vidora-v0.5.2.apk">
-    <img src="https://img.shields.io/badge/Download%20APK-v0.5.2-111113?style=for-the-badge" alt="Download APK" />
+  <a href="https://github.com/dipodev20/vidora-app/releases/download/v0.5.4/vidora-v0.5.4.apk">
+    <img src="https://img.shields.io/badge/Download%20APK-v0.5.4-111113?style=for-the-badge" alt="Download APK" />
   </a>
 </p>
 
@@ -49,7 +49,7 @@ Playback availability depends on the network, region, device and changes on the 
 ## APK installation
 
 1. Open the **Releases** section of this repository.
-2. Download **vidora-v0.5.2.apk**.
+2. Download **vidora-v0.5.4.apk**.
 3. On Android, allow installation from unknown sources for the browser or file manager used to open the APK.
 4. Open the downloaded APK and confirm the installation.
 5. Grant notification, network and background access permissions if prompted.
@@ -60,6 +60,6 @@ File size: `68.0 MB`
 
 File integrity check (SHA-256):
 
-`31783a9aef0b59560385c9df4723e1865fc84dd55107e601012cd78e5af3a354`
+`ff92fb6b3b81b3e10960abce9bd48aac2ef3c31affcd6857eda68711f42ac8e8`
 
 This is an unofficial application. Use it at your own risk and comply with the laws of your region and the terms of the services you use.
