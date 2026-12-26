@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dipodev20/vidora-app/releases/download/v0.5.5/vidora-v0.5.5.apk">
-    <img src="https://img.shields.io/badge/Download%20APK-v0.5.5-111113?style=for-the-badge" alt="Download APK" />
+  <a href="https://github.com/dipodev20/vidora-app/releases/download/v0.5.6/vidora-v0.5.6.apk">
+    <img src="https://img.shields.io/badge/Download%20APK-v0.5.6-111113?style=for-the-badge" alt="Download APK" />
   </a>
 </p>
 
@@ -46,20 +46,26 @@ Playback availability depends on the network, region, device and changes on the 
 
 <p align="center"><sub>Sliding carousel of all five screens · <a href="https://dipodev20.github.io/vidora-app/">open interactive version</a></sub></p>
 
+## What's new in 0.5.6
+
+- **Streams** — live broadcasts and finished stream recordings in a dedicated section.
+- **Live chat** — read the stream chat with Top chat / All messages modes, superchats and memberships.
+- **Stream search** — find live streams and recordings with dedicated search filters.
+
 ## APK installation
 
 1. Open the **Releases** section of this repository.
-2. Download **vidora-v0.5.5.apk**.
+2. Download **vidora-v0.5.6.apk**.
 3. On Android, allow installation from unknown sources for the browser or file manager used to open the APK.
 4. Open the downloaded APK and confirm the installation.
 5. Grant notification, network and background access permissions if prompted.
 
 Requirement: Android 7.0 or newer.
 
-File size: `68.0 MB`
+File size: `68.5 MB`
 
 File integrity check (SHA-256):
 
-`a8e13d37d4df389ee7a1dfbbb7e5bbfddf3a1a91132d179f7b2d5531f72ebff0`
+`f113cd398a991d0132057859f0c5863dcd8ca0217aa9f0124f5c77ad79ea8880`
 
 This is an unofficial application. Use it at your own risk and comply with the laws of your region and the terms of the services you use.
